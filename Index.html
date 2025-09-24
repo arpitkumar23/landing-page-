@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Body & Laser - Medical Aesthetics & Wellness</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Top Info Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top top-navbar d-none d-lg-block"
+        style="z-index:1041; background:#fff;">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <img src="image.png" alt="Elite Body & Laser Logo" style="height:100px; width:auto;" class="me-2">
+            </a>
+            <div class="row text-center w-100">
+                <div class="col-md-4 mb-2 mb-md-0">
+                    <i class="fas fa-phone-alt" style="color:#28a745; font-size:2rem;"></i>
+                    <span style="font-size:1.3rem; font-weight:bold;">614-503-1749</span>
+                </div>
+                <div class="col-md-4 mb-2 mb-md-0">
+                    <i class="fas fa-map-marker-alt" style="color:#dc3545; font-size:2rem;"></i>
+                    <span style="font-size:1.3rem;">60 Powell Rd Lewis Center, OH 43035</span>
+                </div>
+                <div class="col-md-4">
+                    <i class="far fa-clock" style="color:#ffc107; font-size:2rem;"></i>
+                    <span style="font-size:1.3rem;">Mon & Wed: 8-5 | Tue, Thu, Fri: 8-3</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Menu Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top main-navbar" style="top:120px; z-index:1040;">
+        <div class="container">
+            <!-- Brand (Mobile Only) -->
+            <a class="navbar-brand d-lg-none fw-bold d-flex align-items-center" href="#">
+                <img src="image.png" alt="Elite Body & Laser Logo" style="height:60px; width:auto;" class="me-2">
+            </a>
+
+            <!-- Toggler / Hamburger -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarCollapse"
+                aria-controls="mainNavbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible Nav -->
+            <div class="collapse navbar-collapse" id="mainNavbarCollapse">
+                <ul class="navbar-nav me-auto">
+                    <!-- ABOUT -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#about" id="aboutDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">ABOUT</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#our-story">Our Story</a></li>
+                            <li><a class="dropdown-item" href="#our-team">Our Team</a></li>
+                            <li><a class="dropdown-item" href="#testimonials">Testimonials</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- SPECIALS -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#specials" id="specialsDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">SPECIALS</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#promotions">Current Promotions</a></li>
+                            <li><a class="dropdown-item" href="#seasonal">Seasonal Offers</a></li>
+                            <li><a class="dropdown-item" href="#packages">Package Deals</a></li>
+                        </ul>
+                    </li>
+
+                    <div class="gap-divider d-none d-lg-block"></div>
+
+                    <!-- SERVICES -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#services" id="servicesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">SERVICES</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#all-services">All Services</a></li>
+                            <li><a class="dropdown-item" href="#consultation">Consultation</a></li>
+                            <li><a class="dropdown-item" href="#treatment-plans">Treatment Plans</a></li>
+                        </ul>
+                    </li>
+
+                    <div class="gap-divider d-none d-lg-block"></div>
+
+                    <!-- BODY SCULPTING -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#body-sculpting" id="bodySculptingDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">BODY SCULPTING</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#coolsculpting">CoolSculpting</a></li>
+                            <li><a class="dropdown-item" href="#emsculpt">Emsculpt NEO</a></li>
+                            <li><a class="dropdown-item" href="#sculpsure">SculpSure</a></li>
+                            <li><a class="dropdown-item" href="#vanquish">Vanquish ME</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- INJECTABLES -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#injectables" id="injectablesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">INJECTABLES</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#botox">Botox</a></li>
+                            <li><a class="dropdown-item" href="#fillers">Dermal Fillers</a></li>
+                            <li><a class="dropdown-item" href="#kybella">Kybella</a></li>
+                            <li><a class="dropdown-item" href="#prp">PRP Therapy</a></li>
+                        </ul>
+                    </li>
+
+                    <div class="gap-divider d-none d-lg-block"></div>
+
+                    <!-- WELLNESS -->
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#wellness">WELLNESS</a>
+                    </li>
+
+                    <div class="gap-divider d-none d-lg-block"></div>
+
+                    <!-- MEN'S HEALTH -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#mens-health" id="mensHealthDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">MEN'S HEALTH</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#hair-restoration">Hair Restoration</a></li>
+                            <li><a class="dropdown-item" href="#skin-rejuvenation">Skin Rejuvenation</a></li>
+                            <li><a class="dropdown-item" href="#body-contouring">Body Contouring</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- FINANCING -->
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#financing">FINANCING</a>
+                    </li>
+                </ul>
+
+                <!-- Contact Button -->
+                <div class="gap-divider d-none d-lg-block"></div>
+                <div class="d-flex">
+                    <a href="#contact" class="btn btn-lg btn-outline-danger mt-1" style="height: 50px;"
+                        aria-label="Contact Us">
+                        Contact
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+   <section class="hero-section text-center py-5" style="top: 30px;">
+  <div class="container">
+    <h1 class="display-4 fw-bold animate__animated animate__fadeInDown">
+      Representative Experts
+    </h1>
+    <p class="lead animate__animated animate__fadeIn animate__delay-1s">
+      Premium aesthetic treatments for body and skin
+    </p>
+    <a href="#contact"
+      class="btn btn-primary btn-lg mt-3 animate__animated animate__fadeInUp animate__delay-2s">
+      Schedule Consultation
+    </a>
+  </div>
+</section>
+
+<section>
+  <div class="container text-center">
+    <!-- Reduced margin & padding here -->
+    <h2 class="section-title mb-4" style="margin-top: 60px;">Our Services</h2> 
+
+    <img src="https://plus.unsplash.com/premium_photo-1668898899024-02f028349666?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWVkaWNhbCUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D"
+      class="card-img-top rounded shadow-sm"
+      alt="medical aesthetics"
+      style="max-width: 100%; height: auto;">
+
+    <div class="card-body text-center mt-4">
+      <h2 class="section-title mb-3">Our Commitment to You</h2>
+      <p class="card-text mb-0">
+        At Elite Body & Laser, we are dedicated to providing exceptional aesthetic
+        and wellness services tailored to your unique needs. Our experienced team
+        uses the latest technology to ensure safe and effective treatments in a
+        comfortable environment.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Left Column -->
+            <div class="col-lg-8 p-3">
+                <h2 class="section-title mb-4">Popular Services</h2>
+                <div class="row">
+                    <!-- Service Cards -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card service-card h-100 text-center p-3 animate__animated">
+                            <div class="service-icon mb-2"><i class="fas fa-snowflake fa-2x"></i></div>
+                            <h5 class="card-title">CoolSculpting</h5>
+                            <p class="card-text">Non-invasive fat reduction treatment that freezes away stubborn fat.
+                            </p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card service-card h-100 text-center p-3 animate__animated">
+                            <div class="service-icon mb-2"><i class="fas fa-times-circle fa-2x"></i></div>
+                            <h5 class="card-title">Tattoo Removal</h5>
+                            <p class="card-text">Advanced laser technology to safely and effectively remove unwanted
+                                tattoos.</p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card service-card h-100 text-center p-3 animate__animated">
+                            <div class="service-icon mb-2"><i class="fas fa-cut fa-2x"></i></div>
+                            <h5 class="card-title">Laser Hair Removal</h5>
+                            <p class="card-text">Permanent reduction of unwanted hair with our advanced laser systems.
+                            </p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card service-card h-100 text-center p-3 animate__animated">
+                            <div class="service-icon mb-2"><i class="fas fa-dumbbell fa-2x"></i></div>
+                            <h5 class="card-title">Emsculpt NEO</h5>
+                            <p class="card-text">Build muscle and burn fat simultaneously with this revolutionary
+                                technology.</p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card service-card h-100 text-center p-3 animate__animated">
+                            <div class="service-icon mb-2"><i class="fas fa-syringe fa-2x"></i></div>
+                            <h5 class="card-title">Botox</h5>
+                            <p class="card-text">Reduce the appearance of wrinkles and fine lines with Botox treatments.
+                            </p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card service-card h-100 text-center p-3 animate__animated">
+                            <div class="service-icon mb-2"><i class="fas fa-plus-circle fa-2x"></i></div>
+                            <h5 class="card-title">All Services</h5>
+                            <p class="card-text">Explore our complete range of aesthetic and wellness treatments.</p>
+                            <a href="#" class="btn btn-outline-primary">View All</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog -->
+                <div class="mt-5">
+                    <h2 class="section-title">Latest News</h2>
+                    <div class="blog-post mt-3">
+                        <h3>MEDICAL WEIGHT LOSS</h3>
+                        <h4>What is the Best Injection for Weight Loss?</h4>
+                        <p class="text-muted">POSTED ON 05/13/2025 BY ELITE BODY AND LASER</p>
+                        <p>Medical weight loss programs have evolved significantly, with injectable medications becoming
+                            increasingly popular. These treatments can help suppress appetite, increase metabolism, and
+                            support sustainable weight management when combined with lifestyle changes.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="col-lg-4">
+                <div class="contact-info mb-4 p-3 animate__animated">
+                    <h3 class="section-title">Get In Touch</h3>
+                    <p><i class="fas fa-phone-alt"></i> <strong>(614) 503-1749</strong></p>
+                    <p><i class="fas fa-envelope"></i> info@elitebodyandlaser.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 60 Powell Road<br>Lewis Center, OH 43035</p>
+
+                    <h5 class="mt-4">Business Hours</h5>
+                    <table class="table table-sm">
+                        <tr>
+                            <td>Monday & Wednesday:</td>
+                            <td>8:00 AM - 5:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday, Thursday, Friday:</td>
+                            <td>8:00 AM - 3:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday & Sunday:</td>
+                            <td>Closed</td>
+                        </tr>
+                    </table>
+                    <a href="#contact" class="btn btn-primary mt-3 w-100">Request Appointment</a>
+                </div>
+
+                <!-- Specials -->
+                <div class="card mb-4 specials-card animate__animated">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">Current Specials</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">20% Off First CoolSculpting Treatment</li>
+                            <li class="list-group-item">Buy 3 Botox Sessions, Get 1 Free</li>
+                            <li class="list-group-item">Laser Hair Removal Package Discounts</li>
+                            <li class="list-group-item">Free Consultation for New Clients</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <h2 class="section-title mb-4">Why Choose Elite Body & Laser?</h2>
+                    <p>At Elite Body & Laser, we are committed to providing exceptional aesthetic and wellness services
+                        tailored to your unique needs. Our experienced team uses the latest technology to ensure safe
+                        and effective treatments in a comfortable environment.</p>
+                </div>
+            </div>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus neque fugiat nam ab consequatur
+                consequuntur sunt velit suscipit quidem a dolorum ipsum enim iusto, adipisci itaque exercitationem saepe
+                necessitatibus corporis beatae quas inventore voluptatibus ex veniam esse! Accusantium optio maiores
+                quod quaerat corporis, nulla quis aut repellat dignissimos, harum quo ducimus ea asperiores, sapiente
+                voluptate molestiae tempore distinctio praesentium nisi a eveniet rerum voluptatibus odio? Deserunt
+                voluptatum saepe excepturi magni aperiam quo veritatis magnam beatae cupiditate! Laboriosam repellat
+                quam, sed maxime est quibusdam eaque perferendis illum id quaerat aliquid aliquam molestiae consectetur
+                modi libero maiores. Sit eligendi quisquam cumque natus?
+            </p>
+
+        </div>
+    </section>
+    <section id="about" class="py-5">
+        <div class="container my-5">
+            <div class="row justify-content-center mb-4">
+                <div class="col-md-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body text-center">
+                            <h2 class="section-title mb-4">Our Mission</h2>
+                            <p>To enhance the natural beauty and well-being of our clients through personalized,
+                                innovative, and effective aesthetic and wellness treatments delivered with the highest
+                                standards of care and professionalism.
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum nemo provident dolorum ex
+                                quam aut nesciunt, autem illo at minus sunt reprehenderit, magnam omnis quaerat sapiente
+                                qui laudantium, facilis repellendus magni ut deleniti deserunt tempora maxime
+                                architecto! Quasi eligendi quidem, cupiditate repellendus nihil accusamus dicta fugit
+                                perferendis nulla maxime repudiandae sit saepe earum libero, tenetur ex ut porro
+                                sapiente necessitatibus! Tenetur minus, quidem adipisci excepturi odio vero maiores sit,
+                                commodi repudiandae voluptatem iste voluptatum ipsum, facere eaque tempore illum
+                                perspiciatis architecto. Consectetur, sunt quaerat! Labore quasi aut at, mollitia
+                                consectetur, quam temporibus id atque tenetur quidem error, explicabo sequi. Nostrum,
+                                sapiente. Odit pariatur cupiditate, quos tempora libero exercitationem earum quibusdam
+                                amet deserunt inventore ipsam fugiat reiciendis? Facilis, eaque vitae corrupti
+                                asperiores placeat accusamus maiores inventore tenetur. Soluta pariatur, repellat,
+                                exercitationem consectetur harum fugiat quae temporibus ipsam ducimus, ratione
+                                aspernatur magnam reprehenderit! Quod, officia alias nihil culpa esse voluptatum aliquid
+                                sequi quas hic ex commodi quis saepe aperiam ab recusandae est laudantium numquam vero
+                                repellendus tempore enim. Magnam laudantium vel quod quisquam atque beatae temporibus
+                                recusandae voluptas expedita nihil unde eligendi aut, ducimus perferendis vitae dolorem.
+                                Dolorem beatae laborum possimus earum, cum quam deleniti aperiam. Id nisi nam ex animi
+                                in?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body text-center">
+                            <h2 class="section-title mb-4">Our Vision</h2>
+                            <p>To be the leading provider of medical aesthetics and wellness services, recognized for
+                                our commitment to excellence, innovation, and client satisfaction, while fostering a
+                                supportive and empowering environment for both clients and staff.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <img src="image.png" alt="Elite Body & Laser Logo"
+                        style="height:100px; width:auto; background-color: aliceblue; padding: 10px;" class="mb-2">
+                    <p>Premium aesthetic treatments for body and skin enhancement. Our expert team provides personalized
+                        care using the latest technology.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="#about">About Us</a>
+                        <a href="#services">Our Services</a>
+                        <a href="#body-sculpting">Body Sculpting</a>
+                        <a href="#injectables">Injectables</a>
+                        <a href="#wellness">Wellness</a>
+                        <a href="#mens-health">Men's Health</a>
+                        <a href="#financing">Financing Options</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Information</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> 60 Powell Road<br>Lewis Center, OH 43035</p>
+                    <p><i class="fas fa-phone-alt"></i> (614) 503-1749</p>
+                    <p><i class="fas fa-envelope"></i> info@elitebodyandlaser.com</p>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2023 Elite Body & Laser. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light me-3">Privacy Policy</a>
+                    <a href="#" class="text-light">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript for animations -->
+    <script>
+        function updateNavColors() {
+  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+  if (window.innerWidth < 992) {
+    navLinks.forEach(link => {
+      link.classList.remove("text-white");
+      link.classList.add("text-dark");
+    });
+  } else {
+    navLinks.forEach(link => {
+      link.classList.remove("text-dark");
+      link.classList.add("text-white");
+    });
+  }
+}
+
+window.addEventListener("load", updateNavColors);
+window.addEventListener("resize", updateNavColors);
+        // Navbar shrink effect on scroll
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 100) {
+                document.body.classList.add('navbar-shrink');
+                document.querySelector('.top-navbar').classList.add('navbar-shrink');
+                document.querySelector('.main-navbar').classList.add('navbar-shrink');
+            } else {
+                document.body.classList.remove('navbar-shrink');
+                document.querySelector('.top-navbar').classList.remove('navbar-shrink');
+                document.querySelector('.main-navbar').classList.remove('navbar-shrink');
+            }
+        });
+
+
+        // Animate elements on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.service-card, .contact-info, .specials-card');
+
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+
+                if (elementPosition < screenPosition) {
+                    element.classList.add('animate__fadeInUp');
+                }
+            });
+        }
+
+        // Initial check for elements in view
+        window.addEventListener('load', animateOnScroll);
+        window.addEventListener('scroll', animateOnScroll);
+
+        // Animate service cards with delay
+        document.addEventListener('DOMContentLoaded', function () {
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+
+</html>
